@@ -22,3 +22,4 @@ The geolocation view supports **2D and 3D** POIs (points of interest).
 ![](https://s3-us-west-1.amazonaws.com/aumentia/wiki/browser/2s.png)
 ![](https://s3-us-west-1.amazonaws.com/aumentia/wiki/browser/3s.jpg)
 ![](https://s3-us-west-1.amazonaws.com/aumentia/wiki/browser/4s.jpg)
+![](https://s3-us-west-1.amazonaws.com/aumentia/wiki/browser/5s.jpg)
