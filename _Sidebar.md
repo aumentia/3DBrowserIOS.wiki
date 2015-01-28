@@ -1,5 +1,5 @@
 * [Installing 3D AR Browser](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/Installing-AR-Browser-Framework)
-* [3D ARBrowser](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/ARBrowser3D)
+* [Adding 3D ARBrowser](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/ARBrowser3D)
 * [Add / Remove 2D and 3D POIs](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/Add---remove-2D-and-3D-POIs)
 * [POI clicked and POI selected](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/POI-clicked-and-POI-selected)
 * [Dynamic texture update](https://github.com/aumentia/Hello3DBrowser_iOS/wiki/Dynamic-Texture-Update)
