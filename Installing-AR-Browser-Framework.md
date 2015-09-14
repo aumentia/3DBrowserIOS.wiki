@@ -62,10 +62,10 @@ Add the **ARBrowser3D.framework **from the SDK folder
 * Frameworks/
   * ARBrowser3D.framework
 
-Add the **AR3D_radar_1.framework** from the SDK folder
+Add the **ARBrowser3DRadar.framework** from the SDK folder
 
 * Frameworks/
-  * AR3D_radar_1.framework
+  * ARBrowser3DRadar.framework
 
 
 ### Deactivate PNG Compression
