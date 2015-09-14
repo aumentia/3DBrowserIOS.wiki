@@ -1,12 +1,12 @@
 This plugin adds a radar to the Browser view that displays the position (orientation & distance) of the POIs around the user.
 
-To use this framework (**RB3D_radar_1.framework**), follow the next steps:
+To use this framework (** ARBrowser3DRadar.framework**), follow the next steps:
 
-* Add to your project: **ARB3D_radar_1.framework** and **resources.bundle**.
-* Import the **<ARB3D_radar_1/PoiRadarController.h>** file in the ViewController.h:
+* Add to your project: ** ARBrowser3DRadar.framework** and **resources.bundle**.
+* Import the **< ARBrowser3DRadar/PoiRadarController.h>** file in the ViewController.h:
 
 ```objective-c
-    #import <ARB3D_radar_1/PoiRadarController.h>;
+    #import <ARBrowser3DRadar/ARBrowser3DRadar.h>;
 ```
 * Create a PoiRadarController instance and an array to save the POIs that will be added to the Browser:
 
