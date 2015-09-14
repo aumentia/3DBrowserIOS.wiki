@@ -5,7 +5,7 @@ Import the **ARBrowser3D Framework** and its protocol. We need to set up the Loc
 ```objective-c
 #import <UIKit/UIKit.h>
  
-#import <ARBrowser3D/3DBrowser.h>
+#import <ARBrowser3D/ARBrowser3D.h>
  
 @interface ViewController : UIViewController <EDBrowserProtocol, CLLocationManagerDelegate>
 {
